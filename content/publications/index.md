@@ -20,10 +20,10 @@ publications:
 
   - year: 2026
     title: "Research to improve the psychological well-being of dogs"
-    url: "https://www.science.org/doi/10.1126/science.aej1866"
+    url: "https://doi.org/10.1126/science.aej1866"
     authors: "Dzirasa K, Gruen M, Zarate JM, Abdus-Saboor I, Airan R, Anderson D, Campbell S, Carlson DE, Chen F, Cherukuri T, Crawford L, Golab GC, Goodwin CR, Johnson A, Jones S, Liston C, Lohi H, Kimmerling E, Montgomery SA, Muglia LJ, Olby N, Parikh SS, Pereira TD, Stangl M, Nelson C, Zeng H, Marshall L, Conlee K, Hare B."
     venue: "Science"
-    details: "394(6829), 1189-1192 (2026)."
+    details: "394(6829), 1189–1192 (2026)."
     note: "[Policy forum]"
 
   - year: 2025
