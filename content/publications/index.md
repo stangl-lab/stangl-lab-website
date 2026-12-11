@@ -18,6 +18,13 @@ publications:
     venue: "Imaging Neuroscience"
     details: "4, IMAG.a.1196 (2026)."
 
+  - year: 2026
+    title: "Research to improve the psychological well-being of dogs"
+    url: "https://www.science.org/doi/10.1126/science.aej1866"
+    authors: "Dzirasa K, Gruen M, Zarate JM, Abdus-Saboor I, Airan R, Anderson D, Campbell S, Carlson DE, Chen F, Cherukuri T, Crawford L, Golab GC, Goodwin CR, Johnson A, Jones S, Liston C, Lohi H, Kimmerling E, Montgomery SA, Muglia LJ, Olby N, Parikh SS, Pereira TD, Stangl M, Nelson C, Zeng H, Marshall L, Conlee K, Hare B."
+    venue: "Science"
+    details: "394(6829), 1189-1192 (2026)."
+
   - year: 2025
     title: "Altered coding of environmental boundaries in human aging: an fMRI study"
     url: "https://doi.org/10.1002/hipo.70044"
