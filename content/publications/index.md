@@ -24,6 +24,7 @@ publications:
     authors: "Dzirasa K, Gruen M, Zarate JM, Abdus-Saboor I, Airan R, Anderson D, Campbell S, Carlson DE, Chen F, Cherukuri T, Crawford L, Golab GC, Goodwin CR, Johnson A, Jones S, Liston C, Lohi H, Kimmerling E, Montgomery SA, Muglia LJ, Olby N, Parikh SS, Pereira TD, Stangl M, Nelson C, Zeng H, Marshall L, Conlee K, Hare B."
     venue: "Science"
     details: "394(6829), 1189-1192 (2026)."
+    note: "[Policy forum]"
 
   - year: 2025
     title: "Altered coding of environmental boundaries in human aging: an fMRI study"
@@ -46,6 +47,7 @@ publications:
     context: "In Grafman JH (Ed.),"
     venue: "Encyclopedia of the Human Brain"
     details: "(2nd ed., Vol. 2, pp. 202–214). Elsevier (2025)."
+    note: "[Book chapter]"
 
   - year: 2024
     title: "Entorhinal-based path integration selectively predicts midlife risk of Alzheimer's disease"
@@ -98,6 +100,7 @@ publications:
     context: "In Axmacher N (Ed.),"
     venue: "Intracranial EEG: A Guide for Cognitive Neuroscientists"
     details: "(pp. 891–906). Springer (2023)."
+    note: "[Book chapter]"
 
   - year: 2021
     title: "Boundary-anchored neural mechanisms of location-encoding for self and others"
@@ -128,6 +131,7 @@ publications:
     context: "In Pollmann S (Ed.),"
     venue: "Spatial Learning and Attention Guidance"
     details: "(Neuromethods, Vol. 151, pp. 257–279). Humana (2019)."
+    note: "[Book chapter]"
 
   - year: 2018
     title: "Compromised grid-cell-like representations in old age as a key mechanism to explain age-related navigational deficits"
